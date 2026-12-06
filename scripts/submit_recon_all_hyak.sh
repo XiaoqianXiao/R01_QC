@@ -12,7 +12,7 @@ source "$config"
 bids_dir="${BIDS_DIR:?Set BIDS_DIR in config}"
 out_dir="${FREESURFER_OUT:-${QC_ROOT}/derivatives/freesurfer}"
 log_dir="${FREESURFER_LOG_DIR:-${QC_ROOT}/logs/recon-all}"
-image="${FREESURFER_IMAGE:-/gscratch/fang/images/freesurfer.sif}"
+image="${FREESURFER_IMAGE:-/gscratch/fang/resources/images/freesurfer.sif}"
 license="${FREESURFER_LICENSE:-/mmfs1/home/xxqian/files/fs_license.txt}"
 [[ -d "$bids_dir" && -r "$image" && -r "$license" ]] || { echo "ERROR: Check BIDS_DIR, FREESURFER_IMAGE and FREESURFER_LICENSE." >&2; exit 2; }
 command -v sbatch >/dev/null || { echo "ERROR: sbatch unavailable" >&2; exit 127; }
