@@ -80,9 +80,9 @@ bash scripts/submit_recon_all_hyak.sh config/mri_preproc.env 123 sub-456
 Wait until the recon-all jobs finish, then submit pial-to-STL conversion for all completed subjects or the same selected subjects:
 
 ```bash
-sbatch scripts/submit_convert_pial_to_stl.sh
+bash scripts/submit_convert_pial_to_stl.sh config/mri_preproc.env
 # Or for selected subjects:
-sbatch scripts/submit_convert_pial_to_stl.sh 123 sub-456
+bash scripts/submit_convert_pial_to_stl.sh config/mri_preproc.env 123 sub-456
 ```
 
 By default, recon-all outputs are in `QC/derivatives/freesurfer`, and the left and right STL files are in `QC/derivatives/for3D/stl_mesh/sub-<ID>/`. Recon-all skips subjects without exactly one T1w image and existing incomplete outputs; review those cases before processing. Conversion skips incomplete subjects and subjects missing a pial surface. Repeating conversion can overwrite existing STL files.
