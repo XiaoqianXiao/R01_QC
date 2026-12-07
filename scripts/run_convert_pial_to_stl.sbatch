@@ -1,6 +1,6 @@
 #!/bin/bash
 #SBATCH --job-name=fs_stl
-#SBATCH --partition=cpu-g2
+#SBATCH --partition=ckpt-all
 #SBATCH --account=fang
 #SBATCH --nodes=1
 #SBATCH --ntasks=1
